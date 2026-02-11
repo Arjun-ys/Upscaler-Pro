@@ -1,0 +1,23 @@
+# AI Image Upscaler - Dependencies for Python 3.11
+# ================================================
+
+# GUI Framework
+customtkinter==5.2.2          # Modern, customizable tkinter UI components
+
+# Image Processing
+Pillow==10.2.0                # Image loading, saving, and basic manipulation
+opencv-python==4.9.0.80       # Advanced image processing operations
+
+# AI/ML Libraries
+torch==2.1.2                  # PyTorch (CPU version) - Deep learning framework
+torchvision==0.16.2           # PyTorch vision utilities
+numpy==1.26.4                 # Numerical computing, array operations
+
+# Real-ESRGAN Model
+realesrgan==0.3.0             # AI super-resolution model for image enhancement
+basicsr==1.4.2                # Basic Super-Resolution framework (required by Real-ESRGAN)
+facexlib==0.3.0               # Face detection/enhancement (optional, but required by realesrgan)
+gfpgan==1.3.8                 # Face restoration (required by realesrgan dependencies)
+
+# Additional utilities
+tqdm==4.66.1                  # Progress bars for long operations
